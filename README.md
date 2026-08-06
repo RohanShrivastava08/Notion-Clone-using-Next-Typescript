@@ -1,6 +1,5 @@
 #  🚀 Notion Clone with Next.js, Tailwind CSS, shadcn ui, Convex & Clerk
 
-
 ![Screenshot (521)](https://github.com/user-attachments/assets/bb14d3e8-544d-4e24-abde-4ddc15e3bb4f)
 
 ![Screenshot (525)](https://github.com/user-attachments/assets/c4c95914-2ac1-4f69-a28c-272e59f260d7)
