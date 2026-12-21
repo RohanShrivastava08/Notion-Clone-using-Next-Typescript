@@ -9,7 +9,8 @@ const es = initEdgeStore.create();
 const edgeStoreRouter = es.router({
   publicFiles: es.fileBucket()
   .beforeDelete(() => {
-    return true; 
+    // Fail closed until authenticated ownership can be verified.
+    return false;
   }),
 });
  
