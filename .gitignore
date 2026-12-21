@@ -34,3 +34,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Keep environment secrets local; allow only the sample configuration
+.env
+.env.*
+!.env.example
