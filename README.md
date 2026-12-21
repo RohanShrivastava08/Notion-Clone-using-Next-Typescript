@@ -150,4 +150,4 @@ Issues and pull requests with a clear description are welcome. For larger change
 
 ## Author
 
-**Rohan Shrivastava** · [GitHub](https://github.com/RohanShrivastava08) · [Portfolio](https://minimal-ai-portfolio.vercel.app/) · [Peerlist](https://peerlist.io/rohansh08)
+**Rohan Shrivastava** · [GitHub](https://github.com/RohanShrivastava08) · [Portfolio](https://minimal-portfolio-ten-chi.vercel.app/) · [Peerlist](https://peerlist.io/rohansh08)
